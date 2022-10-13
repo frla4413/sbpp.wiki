@@ -19,6 +19,6 @@ Schematic overview of the solution process:
 3. Set initial condition - init {init_func()}
 4. Integrate in time - sol{Integration([t0 t1], init, dt, rhs_fun)}
 
-See advection/main_.cpp for more details.
+See advection/main**.cpp for more details.
 
-![This is an image](https://myoctocat.com/assets/images/base-octocat.svg)
+![This is an image]()
