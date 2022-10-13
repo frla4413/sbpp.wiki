@@ -1,21 +1,19 @@
-This is a set of c++ functions that can be used to solve a
-intiial-boundary value problem.
+This is a set of c++ functions that can be used to solve an intiial-boundary value problem.
 
-The numerical scheme is based uses finite-difference
-operators on summation-by-parts form.
+The numerical scheme is based uses finite-difference operators on summation-by-parts form.
 
 Requirements:
-  o gcc
-  o cmake
-  o Gtest (for unit testing)
-  o MKL (for GMRES used in implicit time integration)
+* gcc
+* cmake
+* Gtest (for unit testing)
+* MKL (for GMRES used in implicit time integration)
 
 To build:
-  o mkdir Debug
-  o cmake ..
-  o make
+1. mkdir Debug
+2. cmake ..
+3. make
 
-Schematic overwiew of the solution process:
+Schematic overview of the solution process:
   i) Specify the geometry - Ex. blocks {Annulus()}
 
   ii) Form an advection object
