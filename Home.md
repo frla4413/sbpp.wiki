@@ -17,6 +17,6 @@ Schematic overview of the solution process:
 1. Specify the geometry - Ex. blocks {Annulus()}
 2. Form an advection object (boundary conditions are already determined) - advection {blocks, order}
 3. Set initial condition - init {init_func()}
-4. Integrate in time - sol{Integration([t0 t1], init, dt, rhs_fun)
+4. Integrate in time - sol{Integration([t0 t1], init, dt, rhs_fun)}
 
 See advection/main_.cpp for more details.
