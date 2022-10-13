@@ -20,3 +20,5 @@ Schematic overview of the solution process:
 4. Integrate in time - sol{Integration([t0 t1], init, dt, rhs_fun)}
 
 See advection/main_.cpp for more details.
+
+![This is an image](https://myoctocat.com/assets/images/base-octocat.svg)
