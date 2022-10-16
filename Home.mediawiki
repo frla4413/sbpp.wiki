@@ -21,4 +21,4 @@ Schematic overview of the solution process:
 
 See advection/main**.cpp for more details.
 
-![](annulus.gif)
+![](https://github.com/frla4413/sbpp/blob/main/annulus.gif)
